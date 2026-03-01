@@ -1,6 +1,7 @@
 // ==============================
 // CONFIG
 // ==============================
+// Lab 4 async fetch implementation layer
 
 const WORKOUT_API =
   "https://mocki.io/v1/1008d39b-f9d7-49c5-90dc-c6567735c287";
