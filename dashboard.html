@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FitTrack Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+
+  <body>
+    <header>
+      <h1>FitTrack Web App</h1>
+
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="dashboard.html">Dashboard</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section aria-label="Dashboard headings">
+        <h2 id="dashboardHeading">Welcome to Your Dashboard</h2>
+        <h2 id="welcomeUser"></h2>
+      </section>
+
+      <section aria-label="Controls">
+        <button id="loadBtn" type="button">Load Workouts</button>
+
+        <label for="filter">Filter by type</label>
+        <select id="filter" name="filter">
+          <option value="All">All</option>
+          <option value="Run">Run</option>
+          <option value="Gym">Gym</option>
+          <option value="Hyrox">Hyrox</option>
+        </select>
+
+        <button id="logoutBtn" type="button">Logout</button>
+      </section>
+
+      <section aria-label="Summary">
+        <h2>Summary</h2>
+        <section id="summarySection"></section>
+      </section>
+
+      <section aria-label="Results">
+        <h2>Workouts</h2>
+        <section id="resultsSection"></section>
+      </section>
+
+      <section aria-label="Messages">
+        <p id="messageArea"></p>
+      </section>
+    </main>
+
+    <footer>
+      <p>SD Lab 4 Practice — FitTrack</p>
+    </footer>
+  </body>
+</html>

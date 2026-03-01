@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FitTrack Web App</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+
+  <body>
+    <header>
+      <h1>FitTrack Web App</h1>
+
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="dashboard.html">Dashboard</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section aria-label="Messages">
+        <p id="messageArea"></p>
+      </section>
+
+      <section aria-label="Login">
+        <h2>Login</h2>
+
+        <form id="loginForm">
+          <fieldset>
+            <label for="loginUsername">Username</label>
+            <input id="loginUsername" name="loginUsername" type="text" />
+
+            <label for="loginPassword">Password</label>
+            <input id="loginPassword" name="loginPassword" type="password" />
+
+            <button type="submit">Login</button>
+          </fieldset>
+        </form>
+      </section>
+
+      <section aria-label="Register">
+        <h2>Register</h2>
+
+        <form id="registerForm">
+          <fieldset>
+            <label for="regUsername">Username</label>
+            <input id="regUsername" name="regUsername" type="text" />
+
+            <label for="regPassword">Password</label>
+            <input id="regPassword" name="regPassword" type="password" />
+
+            <label for="regConfirm">Confirm Password</label>
+            <input id="regConfirm" name="regConfirm" type="password" />
+
+            <button type="submit">Register</button>
+          </fieldset>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>SD Lab 4 Practice — FitTrack</p>
+    </footer>
+  </body>
+</html>
